@@ -1,0 +1,55 @@
+[package]
+name = "debug_streamer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Solana v3 crates
+solana-sdk = "3.0"
+solana-keypair = "3.0"
+solana-pubkey = "3.0"
+solana-signer = "3.0"
+solana-signature = "3.0"
+solana-packet = "3.0"
+solana-perf = "3.0"
+solana-metrics = "3.0"
+solana-quic-definitions = "3.0"
+solana-tls-utils = "3.0"
+
+# QUIC implementation
+quinn = "0.11"
+quinn-proto = "0.11"
+
+# TLS/crypto
+rustls = { version = "0.23", default-features = false, features = ["ring", "std"] }
+rcgen = "0.13"
+x509-parser = "0.16"
+
+# Async runtime
+tokio = { version = "1.40", features = ["full"] }
+futures = "0.3"
+
+# Logging and debugging
+log = "0.4"
+env_logger = "0.11"
+chrono = "0.4"
+colored = "2.1"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+bincode = "1.3"
+bs58 = "0.5"
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Utilities
+crossbeam-channel = "0.5"
+bytes = "1.5"
+rand = "0.8"
+clap = { version = "4.5", features = ["derive"] }
+
+[dev-dependencies]
+tempfile = "3.10"
